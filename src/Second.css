@@ -1,0 +1,113 @@
+.Main2{
+    background: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(39, 35, 31, 0.07);
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    min-width: 0;
+    padding: 16px;
+    transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.Main2:hover {
+    box-shadow: 0 14px 32px rgba(39, 35, 31, 0.12);
+    transform: translateY(-3px);
+}
+
+.Main2 h1 {
+    grid-column: 1 / -1;
+    margin: 0;
+}
+
+.Main2 h1:nth-of-type(1) {
+    color: var(--muted-color);
+    font-size: 0.85rem;
+    font-weight: 500;
+    order: 3;
+}
+
+.Main2 h1:nth-of-type(2) {
+    align-self: flex-start;
+    background: #f6eee9;
+    border-radius: 999px;
+    color: var(--accent-color);
+    font-size: 0.75rem;
+    font-weight: 650;
+    order: 4;
+    padding: 6px 10px;
+}
+
+.Main2 h1:nth-of-type(3) {
+    color: var(--text-color);
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    order: 1;
+}
+
+.Main2 img {
+    aspect-ratio: 4 / 3;
+    background: #f1efeb;
+    border-radius: 12px;
+    grid-column: 1 / -1;
+    height: auto;
+    object-fit: cover;
+    order: 2;
+    width: 100%;
+}
+
+.Main2 > br {
+    display: none;
+}
+
+.Main2 button {
+    border: 1px solid var(--accent-color);
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 650;
+    min-height: 42px;
+    min-width: 0;
+    order: 5;
+    transition: background-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.Main2 button:first-of-type {
+    background: var(--accent-color);
+    color: #ffffff;
+}
+
+.Main2 button:last-of-type {
+    background: #ffffff;
+    color: var(--accent-color);
+}
+
+.Main2 button:first-of-type:hover {
+    background: var(--accent-hover);
+}
+
+.Main2 button:last-of-type:hover {
+    background: #f6eee9;
+}
+
+.Main2 button:active {
+    transform: scale(0.98);
+}
+
+.Main2 button:focus-visible {
+    outline: 3px solid rgba(164, 92, 71, 0.3);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .Main2,
+    .Main2 button {
+        transition: none;
+    }
+
+    .Main2:hover {
+        transform: none;
+    }
+}
