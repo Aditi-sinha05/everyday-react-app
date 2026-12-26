@@ -2,10 +2,11 @@ import './App.css'
 import First from './First'
 import Second from './Second'
 import Third from './Third'
+import heelsImage from "./assets/heels.jpg";
 
 function App() {
       let uname1 = "Heels"
-      let url1 = "https://cdn.wallpapersafari.com/71/99/zcFE51.jpg"
+      let url1 = heelsImage
       let uname2 = "Hoodie"
       let url2 = "https://i.pinimg.com/736x/9b/df/b1/9bdfb1a744d6c04f1a082489d07eef0f.jpg"
       let uname3 = "Bag"
